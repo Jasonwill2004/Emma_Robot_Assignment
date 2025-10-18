@@ -1,0 +1,37 @@
+{
+  "name": "kaggle-hubspot-sync",
+  "version": "1.0.0",
+  "description": "Automated system to fetch Kaggle datasets and sync to HubSpot CRM",
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "dev": "ts-node src/main.ts",
+    "build": "tsc",
+    "migrate": "sequelize-cli db:migrate",
+    "migrate:undo": "sequelize-cli db:migrate:undo"
+  },
+  "keywords": [
+    "kaggle",
+    "hubspot",
+    "playwright",
+    "sequelize",
+    "mysql",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "sequelize": "^6.35.0",
+    "mysql2": "^3.6.5",
+    "dotenv": "^16.3.1",
+    "csv-parser": "^3.0.0",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.10.5",
+    "sequelize-cli": "^6.6.2"
+  }
+}
